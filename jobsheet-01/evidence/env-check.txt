@@ -1,0 +1,29 @@
+======================================================================
+  DIAGNOSTIK KESIAPAN LINGKUNGAN LAB VOICE & VIDEO NETWORK 2026
+======================================================================
+Sistem Operasi : Linux 7.0.0-44-generic (x86_64)
+Node / Host    : ubuntu-bayu-VivoBook-ASUSLaptop-X415DAP-M415DA
+Python Runtime : 3.14.4 (/usr/bin/python3)
+
+[1] Memeriksa Perangkat Lunak Inti:
+  [V] Python 3.9+                                   : TERPASANG (/usr/bin/python3)
+      Versi: Python 3.14.4
+  [V] FFmpeg Multimedia Framework                   : TERPASANG (/usr/bin/ffmpeg)
+      Versi: ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FF
+  [V] FFprobe Multimedia Stream Analyzer            : TERPASANG (/usr/bin/ffprobe)
+      Versi: ffprobe version 8.0.1-3ubuntu2 Copyright (c) 2007-2025 the F
+  [V] Git Version Control                           : TERPASANG (/usr/bin/git)
+      Versi: git version 2.53.0
+  [X] Docker Container Engine (Opsional/Sistem Lanjut) : BELUM TERPASANG / TIDAK ADA DI PATH
+  [V] Wireshark / TShark Packet Analyzer            : TERPASANG (/usr/bin/wireshark)
+      Versi: TShark (Wireshark) 4.6.4.
+
+[2] Memeriksa Enkoder FFmpeg Penting:
+  [V] Opus Audio Encoder             (libopus) : TERSEDIA
+  [V] AAC Audio Encoder              (aac) : TERSEDIA
+  [V] H.264/AVC Video Encoder        (libx264) : TERSEDIA
+  [V] G.711u PCM Encoder             (pcm_mulaw) : TERSEDIA
+
+======================================================================
+  STATUS KESIAPAN: LINGKUNGAN LABORATORIUM SIAP UNTUK PRAKTIKUM!
+======================================================================
